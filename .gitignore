@@ -1,0 +1,24 @@
+# Private project inputs and development record
+*.vrp
+NOTE.md
+OneDrive*.zip
+
+# Python environment and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+logs/
+private/
+
+# Streamlit credentials/configuration
+.streamlit/secrets.toml
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
